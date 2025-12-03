@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: ai-hmw-api
+    env: python
+    region: oregon
+    branch: main
+    root: api
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+    autoDeploy: true

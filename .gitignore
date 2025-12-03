@@ -1,0 +1,10 @@
+# local env / virtualenv
+.env
+.env.*
+venv/
+.venv/
+__pycache__/
+
+# mac / editor
+.DS_Store
+.vscode/
